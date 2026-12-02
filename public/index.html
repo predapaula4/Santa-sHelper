@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎅 Lista de Dorințe pentru Moș Crăciun</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fulgi de zapada animati -->
+  <div class="snowflakes" aria-hidden="true">
+    <div class="snowflake">❄</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+  </div>
+
+  <div class="container">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="santa-hat">🎅</div>
+      <h1>Scrisoare către Moș Crăciun</h1>
+      <p class="subtitle">Spune-i lui Moș Crăciun ce îți dorești! 🎁</p>
+      <div class="lights">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+      </div>
+    </header>
+
+    <!-- Formular adaugare dorinte -->
+    <section class="card form-card">
+      <h2>✍️ Adaugă o dorință</h2>
+      <form id="wishForm" novalidate>
+        <div class="form-group">
+          <label for="nameInput">Numele tău 🧒</label>
+          <input
+            type="text"
+            id="nameInput"
+            placeholder="ex: Maria, Ion, Andrei..."
+            maxlength="100"
+            autocomplete="off"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="itemInput">Ce îți dorești? 🎀</label>
+          <input
+            type="text"
+            id="itemInput"
+            placeholder="ex: O bicicletă roșie, O jucărie Lego..."
+            maxlength="500"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="prioritySelect">Cât de important este? ⭐</label>
+          <select id="prioritySelect">
+            <option value="mica">⭐ Mic cadou</option>
+            <option value="normal" selected>⭐⭐ Normal</option>
+            <option value="mare">⭐⭐⭐ Mare dorință!</option>
+          </select>
+        </div>
+        <div id="formError" class="error-msg" style="display:none;"></div>
+        <button type="submit" class="btn-submit">
+          🎄 Trimite lui Moș Crăciun!
+        </button>
+      </form>
+    </section>
+
+    <!-- Sectiune cautare -->
+    <section class="card search-card">
+      <h2>🔍 Caută după nume</h2>
+      <div class="search-row">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Scrie un nume..."
+          maxlength="100"
+          autocomplete="off"
+        />
+        <button id="searchBtn" class="btn-search">Caută</button>
+        <button id="showAllBtn" class="btn-outline">Toate</button>
+      </div>
+    </section>
+
+    <!-- Lista de dorinte -->
+    <section class="card list-card">
+      <h2>🎁 Lista de dorințe</h2>
+      <div id="loadingMsg" class="loading">Se încarcă...</div>
+      <div id="emptyMsg" class="empty-msg" style="display:none;">
+        🎅 Nu există dorințe încă. Fii primul!
+      </div>
+      <div id="wishList" class="wish-list"></div>
+    </section>
+
+    <footer class="footer">
+      <p>🎄 Crăciun Fericit! Moș Crăciun citește fiecare dorință cu drag! 🎄</p>
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

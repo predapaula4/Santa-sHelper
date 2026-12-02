@@ -1,0 +1,5 @@
+node_modules/
+wishlist.db
+*.db
+.env
+*.log

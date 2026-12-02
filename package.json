@@ -1,0 +1,15 @@
+{
+  "name": "santas-helper",
+  "version": "1.0.0",
+  "description": "Mini site pentru lista de dorinte de Craciun",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.14.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.3"
+  }
+}
