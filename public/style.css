@@ -331,10 +331,10 @@ body {
 }
 
 .wish-priority {
-  font-size: 0.8em;
-  padding: 2px 10px;
+  font-size: 1em;
+  padding: 1px 6px;
   border-radius: 20px;
-  font-weight: bold;
+  letter-spacing: 1px;
 }
 
 .priority-mica   { background: #d5f5e3; color: #1e8449; }
@@ -417,9 +417,18 @@ body {
 }
 
 /* ---- RESPONSIVE ---- */
-@media (max-width: 520px) {
-  .header h1  { font-size: 1.5em; }
-  .card       { padding: 20px 18px; }
-  .search-row { flex-direction: column; }
+@media (max-width: 600px) {
+  .header h1       { font-size: 1.4em; }
+  .header          { padding: 28px 16px 20px; }
+  .santa-hat       { font-size: 3em; }
+  .card            { padding: 18px 14px; }
+  .search-row      { flex-direction: column; }
   .search-row input { min-width: unset; }
+  .wish-item       { gap: 10px; padding: 12px 12px; }
+  .wish-icon       { font-size: 1.5em; }
+  .wish-name       { font-size: 1em; }
+  .wish-item-text  { font-size: 0.93em; }
+  .wish-meta       { gap: 6px; }
+  .btn-submit      { font-size: 1em; padding: 13px; }
+  .lights span     { width: 11px; height: 14px; }
 }

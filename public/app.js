@@ -18,9 +18,9 @@ const emptyMsg      = document.getElementById('emptyMsg');
 
 // Prioritate -> eticheta
 const PRIORITY_LABELS = {
-  mica:   '⭐ Mic cadou',
-  normal: '⭐⭐ Normal',
-  mare:   '⭐⭐⭐ Mare dorință!',
+  mica:   '⭐',
+  normal: '⭐⭐',
+  mare:   '⭐⭐⭐',
 };
 
 // Icoane de cadou in rotatie
