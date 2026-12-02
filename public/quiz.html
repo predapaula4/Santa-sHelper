@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎄 Quiz de Crăciun</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+
+  <!-- Fulgi de zapada -->
+  <div class="snowflakes" aria-hidden="true">
+    <div class="snowflake">❄</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+    <div class="snowflake">❄</div>
+    <div class="snowflake">❅</div>
+    <div class="snowflake">❆</div>
+  </div>
+
+  <div class="container">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="santa-hat">🎄</div>
+      <h1>Quiz de Crăciun</h1>
+      <p class="subtitle">Cât de bine cunoști magia Crăciunului? 🌟</p>
+      <div class="lights">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+      </div>
+    </header>
+
+    <!-- Nav -->
+    <nav class="quiz-nav">
+      <a href="/" class="nav-link">🎁 Lista de Dorințe</a>
+      <span class="nav-active">🎄 Quiz</span>
+    </nav>
+
+    <!-- Ecran start -->
+    <section class="card quiz-card" id="startScreen">
+      <div class="start-content">
+        <div class="start-emoji">🎅</div>
+        <h2>Ești gata?</h2>
+        <p>Moș Crăciun te provoacă cu <strong>10 întrebări</strong> despre magia Crăciunului!</p>
+        <ul class="rules-list">
+          <li>🕐 Ai <strong>15 secunde</strong> per întrebare</li>
+          <li>⭐ Răspuns corect = <strong>10 puncte</strong></li>
+          <li>⚡ Răspuns rapid = <strong>bonus puncte!</strong></li>
+        </ul>
+        <button class="btn-submit" id="startBtn">🎄 Începe Quiz-ul!</button>
+      </div>
+    </section>
+
+    <!-- Ecran quiz -->
+    <section class="card quiz-card" id="quizScreen" style="display:none;">
+      <div class="quiz-header-row">
+        <span class="q-counter" id="qCounter">Întrebarea 1 / 10</span>
+        <span class="q-score" id="qScore">⭐ 0 puncte</span>
+      </div>
+
+      <!-- Timer -->
+      <div class="timer-bar-wrap">
+        <div class="timer-bar" id="timerBar"></div>
+      </div>
+      <div class="timer-text" id="timerText">15</div>
+
+      <!-- Întrebare -->
+      <div class="question-text" id="questionText"></div>
+
+      <!-- Răspunsuri -->
+      <div class="answers-grid" id="answersGrid"></div>
+
+      <!-- Feedback -->
+      <div class="feedback" id="feedback" style="display:none;"></div>
+    </section>
+
+    <!-- Ecran rezultat -->
+    <section class="card quiz-card" id="resultScreen" style="display:none;">
+      <div class="result-content">
+        <div class="result-emoji" id="resultEmoji"></div>
+        <h2 id="resultTitle"></h2>
+        <p id="resultSubtitle"></p>
+        <div class="score-circle">
+          <span id="finalScore"></span>
+          <small>puncte</small>
+        </div>
+        <div class="score-breakdown" id="scoreBreakdown"></div>
+        <button class="btn-submit" id="retryBtn">🔄 Joacă din nou!</button>
+        <a href="/" class="btn-outline-link">🎁 Înapoi la lista de dorințe</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>🎄 Crăciun Fericit! Moș Crăciun citește fiecare dorință cu drag! 🎄</p>
+    </footer>
+
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
